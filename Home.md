@@ -2,7 +2,11 @@ Welcome to the _GMOD_ Aseeem PointShop wiki!
 
 There are some infomation about the addon.  
 
+*Chinese Guide about Aseeem PointShop will be [here](https://genshinroom.21cnt.cn) soon.*
+
 -----
 
-[How to install?](https://github.com/Kamisato-Ayaka-233/Aseeem-PointShop/wiki/How-to-install%3f)  
-[Basic](https://github.com/Kamisato-Ayaka-233/Aseeem-PointShop/wiki/Basic)  
+### Beginner's Guide
+
+* [[How to install?]]  
+* [[Basic]]
