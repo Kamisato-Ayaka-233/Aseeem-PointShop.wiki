@@ -14,7 +14,8 @@
 -----
 
 ## For Chinese
-**You may not need to do step 4 and **  
+
+**You don't need to do step 4**
 
 After you have done step 3, open your game and join in the server you just opened.  
 Press O or F3 after you finish loading, you will call out that menu.  
