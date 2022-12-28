@@ -8,9 +8,8 @@ After joining the server, press O or F3 to open the menu, or say `!aps`/`/aps` i
 
 _Item Manager is planned._
 
-You want to add an item to shop?
-You don't need to shut down your server.
-Just open the <YOUR SERVER>/garrysmod/data/items.json and append the following contents:
+Do You want to add an item to shop?  
+You don't need to shut down your server. Just open the <YOUR SERVER>/garrysmod/data/items.json and append the following contents:
 
 ```
     ,{
