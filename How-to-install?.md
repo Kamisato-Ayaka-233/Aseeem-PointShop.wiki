@@ -11,6 +11,7 @@
 6. Delete all contents in it, except for the top "{" and the bottom "}".  
 7. Continue reading the following pages.  
 
+<!--
 -----
 
 ## For Chinese
@@ -19,4 +20,4 @@
 
 After you have done step 3, open your game and join in the server you just opened.  
 Press O or F3 after you finish loading, you will call out that menu.  
-Read 开始 tab to learn more.
+Read 开始 tab to learn more. -->
